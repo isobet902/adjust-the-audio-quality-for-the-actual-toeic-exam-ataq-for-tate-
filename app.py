@@ -4,8 +4,11 @@ import streamlit as st
 from pedalboard import Pedalboard, LowpassFilter, Distortion, PeakFilter
 from pedalboard.io import AudioFile
 
-st.title("🎧 TOEIC 音声劣化シミュレーター")
-st.caption("音声ファイルをアップロードし、歪みやローパスフィルターで聞き取りにくい音声に変換します。")
+st.set_page_config(
+    page_title="TOEIC音声劣化シミュレーター | リスニング対策ツール",
+    page_icon="🎧",
+    layout="centered",
+)
 
 # 使い方
 with st.expander("📖 使い方", expanded=True):
