@@ -1,2 +1,24 @@
 # adjust-the-audio-quality-for-the-actual-toeic-exam-ataq-for-tate-
-If you get your best score @ the toeic exam, you ought to utilize this "fire" app!
+# 🎧 TOEIC音声劣化シミュレーター
+
+TOEICのリスニング音声をわざと聞き取りにくくして、リスニング力を鍛えるための無料Webツールです。
+
+👉 **アプリはこちら: https://ataq-for-tate.streamlit.app/**
+
+## 作った理由
+本番の試験会場では、スピーカーの音がこもったり割れたりして聞き取りにくいことがあります。
+そこで自分の問題集の音声を劣化させて練習したところ、リスニングの点数が約100点上がりました。
+同じ悩みを持つ人が使えるように、Webアプリにしました。
+
+## 使い方
+1. 音声ファイル(MP3/WAV)をアップロード
+2. 「こもり具合」と「歪み具合」のスライダーを調整
+3. 「音声の劣化変換を実行」を押す
+4. 劣化した音声を再生・ダウンロード
+
+## 使用技術
+Python / Streamlit / Pedalboard / NumPy
+
+## 注意
+- 非公式の個人制作ツールで、ETS・TOEICとは関係ありません
+- 著作権のある音声は、ご自身で利用できる範囲でのみお使いください
